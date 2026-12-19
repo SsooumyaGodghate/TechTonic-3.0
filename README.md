@@ -768,3 +768,26 @@
     </td>
   </tr>
 </table>
+<!-- Contributor Card -->
+<table>
+  <tr>
+    <td align="center" width="150">
+      <a href="https://github.com/SsooumyaGodghate">
+        <img src="https://github.com/SsooumyaGodghate.png?size=160" width="105" height="105" alt="Ssooumya Godghate" />
+      </a>
+      <br />
+      <a href="https://github.com/SsooumyaGodghate">
+        <img src="https://img.shields.io/badge/@SsooumyaGodghate-0d1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+      </a>
+    </td>
+    <td width="600">
+      <h3><a href="https://github.com/SsooumyaGodghate">Ssooumya Godghate</a></h3>
+      <img src="https://img.shields.io/badge/Contributor-238636?style=flat-square" alt="Contributor" />
+      <img src="https://img.shields.io/badge/OpenCode-'26-1f6feb?style=flat-square" alt="OpenCode" />
+      <br /><br />
+      <b>Stack:</b> <code>C</code> <code>C++</code> <code>Python</code> <code>JavaScript</code>
+      <br />
+      <b>One-liner:</b> <i>"Life doesn't come AT you, It comes FROM you."</i>
+    </td>
+  </tr>
+</table>
